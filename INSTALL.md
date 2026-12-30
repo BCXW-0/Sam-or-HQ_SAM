@@ -9,7 +9,7 @@
 3. 按 [模型安装指南](models/README.md) 把要使用的模型放入 ComfyUI 的 models 目录。快速模式用 SAM 2 Small，标准模式用 SAM 2.1 Large，精细模式用 HQ-SAM ViT-B 或 ViT-L。双模型对照会依次调用 Large 与 ViT-B。初始建议先准备 Large，显存紧张时可改用 Small。
 4. 文字定位需 Grounding DINO Swin-T 及 [BERT 英文词表](https://huggingface.co/google-bert/bert-base-uncased)。执行 `python optional_language.py <ComfyUI的models路径>` 下载词表。内置常用中文词表可直接定位物件，加 `--translate` 可从 [Helsinki-NLP](https://huggingface.co/Helsinki-NLP/opus-mt-zh-en) 下载额外的离线翻译模型。翻译可能不准确，见状态栏的实际英文查询。推理过程不上传图片或提示词。
 5. 若要生成图像，请安装 [LanPaint](https://github.com/scraed/LanPaint)，需要 LanPaint_ImageEncode、LanPaint_KSampler、LanPaint_ImageDecode 三个节点。准备 MOSS BF16 扩散模型、与之匹配的文本编码器及 FLUX.2 VAE，在加载器内选择你的文件。可选的颜色匹配依赖 KJNodes 的 ColorMatchV2，RTX VSR 依赖 RTXVideoSuperResolution。两项均默认关闭。
-6. 重启 ComfyUI 并刷新网页，打开 [五节点示例](examples/SmartSelection.json)。点击精修卡片进入工作区。示例两组输入共用基础模型和编码器，四个字符串输入接同一个空字符串。可以另接自己的 LoRA、触发词或主提示词。示例默认关闭画风继承，仅在具备 MOSSOneApply、画风插件及对应配置时开启。
+6. 重启 ComfyUI 并刷新网页，打开 [五节点示例](examples/SmartSelection.json)。点击精修卡片进入工作区。示例两组输入共用基础模型和编码器，五个字符串输入接同一个空字符串。可以另接自己的 LoRA、触发词或主提示词。示例默认关闭画风继承，仅在具备 MOSSOneApply、画风插件及对应配置时开启。
 
 ## 操作
 

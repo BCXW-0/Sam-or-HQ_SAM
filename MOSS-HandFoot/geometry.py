@@ -10,7 +10,7 @@ from scipy import ndimage as ndi
 TARGETS = ("手部", "脚部", "自定义")
 MODES = ("多指 / 趾", "缺指 / 趾", "粘连", "关节方向", "指根连接", "抓握 / 遮挡", "整体重建")
 SIZES = (512, 768, 1024)
-MAX_PIXELS = 236_000_000
+MAX_PIXELS = 24_000_000
 
 def load_config(text):
     if len(text)>36_000_000:
