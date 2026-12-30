@@ -1,0 +1,76 @@
+{
+  "version": 1,
+  "release": "models-v1",
+  "models": [
+    {
+      "id": "sam2-small",
+      "name": "SAM 2 Hiera Small",
+      "path": "sam2/sam2_hiera_small.pt",
+      "bytes": 184309650,
+      "sha256": "95949964d4e548409021d47b22712d5f1abf2564cc0c3c765ba599a24ac7dce3",
+      "license": "Apache-2.0",
+      "release_url": "https://github.com/BCXW-0/Sam-or-HQ_SAM/releases/download/models-v1/sam2_hiera_small.pt",
+      "upstream_url": "https://huggingface.co/facebook/sam2-hiera-small/resolve/e080ada8afd19df5e165abe71b006edc7f4c3d4e/sam2_hiera_small.pt",
+      "upstream_file": "https://huggingface.co/facebook/sam2-hiera-small/blob/e080ada8afd19df5e165abe71b006edc7f4c3d4e/sam2_hiera_small.pt",
+      "model_card": "https://huggingface.co/facebook/sam2-hiera-small/blob/e080ada8afd19df5e165abe71b006edc7f4c3d4e/README.md",
+      "project": "https://github.com/facebookresearch/sam2/blob/2b90b9f5ceec907a1c18123530e92e794ad901a4/README.md",
+      "project_license": "https://github.com/facebookresearch/sam2/blob/2b90b9f5ceec907a1c18123530e92e794ad901a4/LICENSE"
+    },
+    {
+      "id": "sam2.1-large",
+      "name": "SAM 2.1 Hiera Large",
+      "path": "sam2/sam2.1_hiera_large.pt",
+      "bytes": 898083611,
+      "sha256": "2647878d5dfa5098f2f8649825738a9345572bae2d4350a2468587ece47dd318",
+      "license": "Apache-2.0",
+      "release_url": "https://github.com/BCXW-0/Sam-or-HQ_SAM/releases/download/models-v1/sam2.1_hiera_large.pt",
+      "upstream_url": "https://huggingface.co/facebook/sam2.1-hiera-large/resolve/665f8e2ad61cf5f53d65644ff27c8ee525124610/sam2.1_hiera_large.pt",
+      "upstream_file": "https://huggingface.co/facebook/sam2.1-hiera-large/blob/665f8e2ad61cf5f53d65644ff27c8ee525124610/sam2.1_hiera_large.pt",
+      "model_card": "https://huggingface.co/facebook/sam2.1-hiera-large/blob/665f8e2ad61cf5f53d65644ff27c8ee525124610/README.md",
+      "project": "https://github.com/facebookresearch/sam2/blob/2b90b9f5ceec907a1c18123530e92e794ad901a4/README.md",
+      "project_license": "https://github.com/facebookresearch/sam2/blob/2b90b9f5ceec907a1c18123530e92e794ad901a4/LICENSE"
+    },
+    {
+      "id": "hq-b",
+      "name": "HQ-SAM ViT-B",
+      "path": "sam2/sam_hq_vit_b.pth",
+      "bytes": 379335069,
+      "sha256": "14a9d662cd6f5a9c2dba6d40ab0058d88d287e4a18fd6fdc6ad5fb1a3fdeaa57",
+      "license": "Apache-2.0",
+      "release_url": "https://github.com/BCXW-0/Sam-or-HQ_SAM/releases/download/models-v1/sam_hq_vit_b.pth",
+      "upstream_url": "https://huggingface.co/lkeab/hq-sam/resolve/09b02a333b37772133eff3997bdba997867374b7/sam_hq_vit_b.pth",
+      "upstream_file": "https://huggingface.co/lkeab/hq-sam/blob/09b02a333b37772133eff3997bdba997867374b7/sam_hq_vit_b.pth",
+      "model_card": "https://huggingface.co/lkeab/hq-sam/blob/09b02a333b37772133eff3997bdba997867374b7/README.md",
+      "project": "https://github.com/SysCV/sam-hq/blob/e696978d60352dc9a26b12631cd91781502c6546/README.md",
+      "project_license": "https://github.com/SysCV/sam-hq/blob/e696978d60352dc9a26b12631cd91781502c6546/LICENSE"
+    },
+    {
+      "id": "hq-l",
+      "name": "HQ-SAM ViT-L",
+      "path": "sam2/sam_hq_vit_l.pth",
+      "bytes": 1254865805,
+      "sha256": "e1a6c385d62bf005ded91a54d5ec55c985cfc4103ef89c08d90f39f04934c343",
+      "license": "Apache-2.0",
+      "release_url": "https://github.com/BCXW-0/Sam-or-HQ_SAM/releases/download/models-v1/sam_hq_vit_l.pth",
+      "upstream_url": "https://huggingface.co/lkeab/hq-sam/resolve/09b02a333b37772133eff3997bdba997867374b7/sam_hq_vit_l.pth",
+      "upstream_file": "https://huggingface.co/lkeab/hq-sam/blob/09b02a333b37772133eff3997bdba997867374b7/sam_hq_vit_l.pth",
+      "model_card": "https://huggingface.co/lkeab/hq-sam/blob/09b02a333b37772133eff3997bdba997867374b7/README.md",
+      "project": "https://github.com/SysCV/sam-hq/blob/e696978d60352dc9a26b12631cd91781502c6546/README.md",
+      "project_license": "https://github.com/SysCV/sam-hq/blob/e696978d60352dc9a26b12631cd91781502c6546/LICENSE"
+    },
+    {
+      "id": "dino",
+      "name": "Grounding DINO Swin-T OGC",
+      "path": "grounding-dino/groundingdino_swint_ogc.pth",
+      "bytes": 693997677,
+      "sha256": "3b3ca2563c77c69f651d7bd133e97139c186df06231157a64c507099c52bc799",
+      "license": "Apache-2.0",
+      "release_url": "https://github.com/BCXW-0/Sam-or-HQ_SAM/releases/download/models-v1/groundingdino_swint_ogc.pth",
+      "upstream_url": "https://huggingface.co/ShilongLiu/GroundingDINO/resolve/a94c9b567a2a374598f05c584e96798a170c56fb/groundingdino_swint_ogc.pth",
+      "upstream_file": "https://huggingface.co/ShilongLiu/GroundingDINO/blob/a94c9b567a2a374598f05c584e96798a170c56fb/groundingdino_swint_ogc.pth",
+      "model_card": "https://huggingface.co/ShilongLiu/GroundingDINO/blob/a94c9b567a2a374598f05c584e96798a170c56fb/README.md",
+      "project": "https://github.com/IDEA-Research/GroundingDINO/blob/856dde20aee659246248e20734ef9ba5214f5e44/README.md",
+      "project_license": "https://github.com/IDEA-Research/GroundingDINO/blob/856dde20aee659246248e20734ef9ba5214f5e44/LICENSE"
+    }
+  ]
+}
