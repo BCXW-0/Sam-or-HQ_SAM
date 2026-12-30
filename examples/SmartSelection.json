@@ -1,0 +1,324 @@
+{
+  "last_node_id": 5,
+  "last_link_id": 10,
+  "nodes": [
+    {
+      "id": 1,
+      "type": "UNETLoader",
+      "title": "MOSS · Diffusion model",
+      "pos": [
+        0,
+        0
+      ],
+      "size": [
+        395,
+        105
+      ],
+      "order": 0,
+      "mode": 0,
+      "flags": {},
+      "properties": {
+        "Node name for S&R": "UNETLoader"
+      },
+      "widgets_values": [
+        "moss_image_sft_bf16.safetensors",
+        "default"
+      ],
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "MODEL",
+          "type": "MODEL",
+          "slot_index": 0,
+          "links": [
+            1,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "type": "CLIPLoader",
+      "title": "MOSS · Text encoder",
+      "pos": [
+        0,
+        190
+      ],
+      "size": [
+        395,
+        148
+      ],
+      "order": 1,
+      "mode": 0,
+      "flags": {},
+      "properties": {
+        "Node name for S&R": "CLIPLoader"
+      },
+      "widgets_values": [
+        "qwen3.5_9b_bf16.safetensors",
+        "moss_image",
+        "default"
+      ],
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "CLIP",
+          "type": "CLIP",
+          "slot_index": 0,
+          "links": [
+            2,
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "type": "VAELoader",
+      "title": "FLUX.2 · VAE",
+      "pos": [
+        0,
+        420
+      ],
+      "size": [
+        395,
+        88
+      ],
+      "order": 2,
+      "mode": 0,
+      "flags": {},
+      "properties": {
+        "Node name for S&R": "VAELoader"
+      },
+      "widgets_values": [
+        "flux2-vae.safetensors"
+      ],
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "VAE",
+          "type": "VAE",
+          "slot_index": 0,
+          "links": [
+            7
+          ]
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "type": "PrimitiveStringMultiline",
+      "title": "Optional shared text · leave blank",
+      "pos": [
+        0,
+        590
+      ],
+      "size": [
+        395,
+        160
+      ],
+      "order": 3,
+      "mode": 0,
+      "flags": {},
+      "properties": {
+        "Node name for S&R": "PrimitiveStringMultiline"
+      },
+      "widgets_values": [
+        ""
+      ],
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "STRING",
+          "type": "STRING",
+          "slot_index": 0,
+          "links": [
+            3,
+            6,
+            8,
+            9,
+            10
+          ]
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "type": "MOSSHandFootP0",
+      "title": "Smart Selection  /  P1.2",
+      "pos": [
+        566,
+        0
+      ],
+      "size": [
+        936,
+        940
+      ],
+      "order": 4,
+      "mode": 0,
+      "flags": {},
+      "properties": {
+        "Node name for S&R": "MOSSHandFootP0"
+      },
+      "widgets_values": [
+        "{\"v\":1,\"target\":\"自定义\",\"mode\":\"多指 / 趾\",\"source\":\"\",\"dimensions\":[],\"strokes\":[],\"seed\":142857,\"count\":2,\"stack\":1,\"positive\":\"Restore the selected area, matching the surrounding line work, colors, lighting and perspective. Preserve the rest of the image.\",\"negative\":\"duplicated parts, disconnected contours, broken edges\",\"identity\":\"\",\"direction\":\"按原图\",\"visible\":\"按原图\",\"triggers\":false,\"inheritNeg\":false,\"inheritPos\":false,\"guide\":true,\"style\":false,\"fill\":false,\"vsr\":false,\"size\":768,\"steps\":18,\"inner\":3,\"cfg\":2.5,\"denoise\":0.48,\"focus\":\"Image First\",\"context\":3,\"expand\":4,\"blend\":8,\"feather\":2,\"color\":0}"
+      ],
+      "inputs": [
+        {
+          "name": "model1",
+          "type": "MODEL",
+          "link": 1
+        },
+        {
+          "name": "clip1",
+          "type": "CLIP",
+          "link": 2
+        },
+        {
+          "name": "trigger1",
+          "type": "STRING",
+          "link": 3
+        },
+        {
+          "name": "model2",
+          "type": "MODEL",
+          "link": 4
+        },
+        {
+          "name": "clip2",
+          "type": "CLIP",
+          "link": 5
+        },
+        {
+          "name": "trigger2",
+          "type": "STRING",
+          "link": 6
+        },
+        {
+          "name": "vae",
+          "type": "VAE",
+          "link": 7
+        },
+        {
+          "name": "style",
+          "type": "STRING",
+          "link": 8
+        },
+        {
+          "name": "global_neg",
+          "type": "STRING",
+          "link": 9
+        },
+        {
+          "name": "global_pos",
+          "type": "STRING",
+          "link": 10
+        },
+        {
+          "name": "config",
+          "type": "STRING",
+          "link": null,
+          "widget": {
+            "name": "config"
+          }
+        }
+      ],
+      "outputs": []
+    }
+  ],
+  "links": [
+    [
+      1,
+      1,
+      0,
+      5,
+      0,
+      "MODEL"
+    ],
+    [
+      2,
+      2,
+      0,
+      5,
+      1,
+      "CLIP"
+    ],
+    [
+      3,
+      4,
+      0,
+      5,
+      2,
+      "STRING"
+    ],
+    [
+      4,
+      1,
+      0,
+      5,
+      3,
+      "MODEL"
+    ],
+    [
+      5,
+      2,
+      0,
+      5,
+      4,
+      "CLIP"
+    ],
+    [
+      6,
+      4,
+      0,
+      5,
+      5,
+      "STRING"
+    ],
+    [
+      7,
+      3,
+      0,
+      5,
+      6,
+      "VAE"
+    ],
+    [
+      8,
+      4,
+      0,
+      5,
+      7,
+      "STRING"
+    ],
+    [
+      9,
+      4,
+      0,
+      5,
+      8,
+      "STRING"
+    ],
+    [
+      10,
+      4,
+      0,
+      5,
+      9,
+      "STRING"
+    ]
+  ],
+  "groups": [],
+  "config": {},
+  "extra": {
+    "ds": {
+      "scale": 0.72,
+      "offset": [
+        70,
+        90
+      ]
+    }
+  },
+  "version": 0.4
+}

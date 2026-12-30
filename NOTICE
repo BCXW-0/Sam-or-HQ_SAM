@@ -1,0 +1,9 @@
+Sam-or-HQ_SAM · Third-party code and dependencies
+
+MOSS-HandFoot/dino_map.py contains a modified portion of the Transformers converter.
+Copyright 2024 The HuggingFace Inc. team. Licensed under Apache-2.0.
+Upstream file https://github.com/huggingface/transformers/blob/main/src/transformers/models/grounding_dino/convert_grounding_dino_to_hf.py
+Modifications here retain the offline Swin/grounding attention key mapping and configuration helpers, remove network and sample-image code, and change imports. See models/Apache-2.0.txt for the Apache license.
+
+For the five distributed model files see models/MODEL_NOTICES.md and models/manifest.json.
+The MOSS generation weights, FLUX.2 VAE, BERT tokenizer, optional Marian translator, SAM 3 weights, SAM 2 implementation, HQ-SAM implementation and ComfyUI add-ons are not included in the source tree. Obtain them separately from their respective maintainers and review their license terms.
